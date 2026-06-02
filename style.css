@@ -1,10 +1,13 @@
-/* Variabel Warna Modern */
+/* ===================================================
+   VARIABEL WARNA BARU (Strawberry Mint Palette)
+   =================================================== */
 :root {
-    --bg-main: #f8fafc; /* Abu-abu sangat terang */
-    --text-dark: #1e293b; /* Biru keabu-abuan gelap */
+    --bg-main: #fffcf9;       /* Abu-abu sangat terang / Off-white (Sesuai Request) */
+    --text-dark: #1e293b;     /* Biru keabu-abuan gelap untuk keterbacaan tinggi */
     --text-muted: #64748b; 
-    --primary-color: #4f46e5; /* Indigo modern */
-    --primary-hover: #4338ca;
+    --primary-color: #ff6978;  /* Pink / Coral Modern */
+    --primary-hover: #e05362;  /* Pink lebih gelap untuk efek hover tombol */
+    --accent-color: #b1ede8;   /* Mint / Cyan lembut untuk aksen & highlight */
     --card-bg: #ffffff;
     --border-radius: 12px;
     --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
@@ -69,8 +72,8 @@ body {
 
 .nav-links li a:hover, 
 .nav-links li a.active {
-    background-color: #e0e7ff; /* Background indigo super terang */
-    color: var(--primary-color);
+    background-color: var(--accent-color); /* Menggunakan Mint lembut */
+    color: var(--text-dark); /* Teks gelap agar kontras di atas warna mint */
 }
 
 /* Konten Utama */
@@ -128,7 +131,7 @@ p {
 }
 
 blockquote {
-    background: #f1f5f9;
+    background: #f8fafc;
     border-left: 4px solid var(--primary-color);
     padding: 15px 20px;
     border-radius: 0 var(--border-radius) var(--border-radius) 0;
@@ -148,7 +151,7 @@ blockquote {
     border-radius: 50%;
     object-fit: cover;
     margin-bottom: 20px;
-    border: 4px solid #e0e7ff;
+    border: 4px solid var(--accent-color); /* Border foto diganti Mint */
     box-shadow: var(--shadow-md);
     transition: transform 0.3s;
 }
@@ -181,7 +184,7 @@ blockquote {
 .card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-md);
-    border-color: #c7d2fe;
+    border-color: var(--accent-color); /* Border hover diganti Mint */
 }
 
 .card ul {
@@ -201,7 +204,7 @@ blockquote {
 }
 
 .card ul li a::before {
-    content: '📄'; /* Icon sederhana */
+    content: '📄'; 
     margin-right: 8px;
     font-size: 0.9rem;
 }
@@ -253,9 +256,9 @@ footer {
     }
 }
 
-/* ================================
-   GAYA UNTUK TAB MENU (ARTEFAK)
-   ================================ */
+/* ===================================================
+    GAYA UNTUK TAB MENU (ARTEFAK)
+   =================================================== */
 .tab-menu {
     list-style: none;
     display: flex;
@@ -263,7 +266,7 @@ footer {
     margin-bottom: 25px;
     border-bottom: 2px solid #e2e8f0;
     padding-bottom: 15px;
-    overflow-x: auto; /* Bisa digeser jika layar HP kecil */
+    overflow-x: auto; 
 }
 
 .tab-menu li {
@@ -279,13 +282,13 @@ footer {
 }
 
 .tab-menu li:hover {
-    background: #e0e7ff;
-    color: var(--primary-color);
+    background: var(--accent-color); /* Hover tab diganti Mint */
+    color: var(--text-dark);
 }
 
 /* Tab yang sedang aktif */
 .tab-menu li.active {
-    background: var(--primary-color);
+    background: var(--primary-color); /* Menggunakan Pink Utama */
     color: white;
     border-color: var(--primary-color);
     box-shadow: var(--shadow-sm);
@@ -355,8 +358,8 @@ footer {
 }
 
 .accordion-item[open] summary {
-    background-color: #e0e7ff;
-    color: var(--primary-color);
+    background-color: var(--accent-color); /* Accordion aktif diganti Mint */
+    color: var(--text-dark);
     border-bottom: 1px solid #e2e8f0;
 }
 
@@ -377,8 +380,8 @@ footer {
 }
 
 .tag {
-    background: #e0e7ff;
-    color: var(--primary-color);
+    background: var(--accent-color); /* Tag diganti warna Mint lembut */
+    color: var(--text-dark);
     padding: 6px 14px;
     border-radius: 20px;
     font-size: 0.85rem;
@@ -401,24 +404,24 @@ footer {
 /* --- Layout Hero Modern Split --- */
 .hero-split {
     display: flex;
-    align-items: stretch; /* Memastikan kiri dan kanan sama tinggi */
+    align-items: stretch; 
     background: var(--card-bg);
     border-radius: var(--border-radius);
-    overflow: hidden; /* Memastikan foto tidak keluar dari sudut melengkung */
-    min-height: 450px; /* Mengatur tinggi minimum hero */
-    margin: -40px; /* Menghilangkan padding default dari main agar hero menempel ke pinggir */
+    overflow: hidden; 
+    min-height: 450px; 
+    margin: -40px; 
 }
 
 .hero-image-wrapper {
     flex: 1;
-    max-width: 40%; /* Mengatur lebar foto sebesar 40% dari total hero */
-    background-color: #e0e7ff;
+    max-width: 40%; 
+    background-color: var(--accent-color); /* Sisi background foto diganti Mint */
 }
 
 .hero-img-left {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Foto akan memenuhi area tanpa gepeng/distorsi */
+    object-fit: cover; 
     display: block;
 }
 
@@ -427,7 +430,7 @@ footer {
     padding: 60px 50px;
     display: flex;
     flex-direction: column;
-    justify-content: center; /* Teks berada di tengah secara vertikal */
+    justify-content: center; 
     text-align: left;
 }
 
@@ -440,7 +443,7 @@ footer {
 }
 
 .hero-name::after {
-    display: none; /* Hilangkan garis bawah default jika ada */
+    display: none; 
 }
 
 .hero-role {
@@ -474,13 +477,13 @@ footer {
 /* Responsif untuk layar HP */
 @media (max-width: 768px) {
     .hero-split {
-        flex-direction: column; /* Foto pindah ke atas di layar HP */
-        margin: -20px; /* Penyesuaian margin mobile */
+        flex-direction: column; 
+        margin: -20px; 
     }
 
     .hero-image-wrapper {
         max-width: 100%;
-        height: 300px; /* Batasi tinggi foto saat di mode HP */
+        height: 300px; 
     }
 
     .hero-content-right {
@@ -498,13 +501,13 @@ footer {
 /* Layout Foto dan Biodata */
 .profile-card {
     display: flex;
-    align-items: center; /* Menyelaraskan konten di tengah secara vertikal */
+    align-items: center; 
     gap: 30px;
     padding: 30px;
 }
 
 .profile-img-wrapper {
-    flex-shrink: 0; /* Mencegah foto mengecil */
+    flex-shrink: 0; 
 }
 
 .profile-formal-img {
@@ -525,7 +528,7 @@ footer {
     font-size: 1rem;
     color: var(--text-dark);
     display: flex;
-    flex-direction: column; /* Label di atas, isi di bawah */
+    flex-direction: column; 
 }
 
 .info-row strong {
@@ -539,7 +542,7 @@ footer {
     font-weight: 500;
 }
 
-/* Responsif untuk layar HP (Foto pindah ke atas) */
+/* Responsif untuk layar HP */
 @media (max-width: 600px) {
     .profile-card {
         flex-direction: column;
@@ -556,7 +559,7 @@ footer {
 .hero-action {
     display: flex;
     gap: 12px;
-    flex-wrap: wrap; /* Agar tombol turun ke bawah jika layar HP kecil */
+    flex-wrap: wrap; 
 }
 
 /* Tombol Instagram */
